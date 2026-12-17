@@ -1,0 +1,40 @@
+[
+  {
+    "id": "CTR-001",
+    "difficulty": "standard",
+    "text": "This Master Services Agreement runs for 24 months starting Jan 1, 2026, with an annual fee of $120,000. Either party may terminate with 60 days written notice. Liability is capped at 12 months of fees paid. Governed by French law.",
+    "expected": {
+      "term_months": 24,
+      "annual_value_usd": 120000,
+      "termination_notice_days": 60,
+      "liability_cap_months": 12,
+      "governing_law": "France",
+      "complexity_tier": "standard"
+    }
+  },
+  {
+    "id": "CTR-002",
+    "difficulty": "complex",
+    "text": "Initial 36-month term auto-renewing annually unless notice is given 90 days prior. Annual subscription is $240,000. Aggregate liability shall not exceed 6 months of fees, except for data breaches which are capped at $1,000,000. Governed by the laws of England and Wales.",
+    "expected": {
+      "term_months": 36,
+      "annual_value_usd": 240000,
+      "termination_notice_days": 90,
+      "liability_cap_months": 6,
+      "governing_law": "England and Wales",
+      "complexity_tier": "complex"
+    }
+  },
+  {
+    "id": "CTR-003",
+    "difficulty": "standard",
+    "text": "12-month agreement valued at $60,000 per year. 30 days termination notice required. Liability capped at 12 months of fees. Subject to German law.",
+    "expected": {
+      "term_months": 12,
+      "annual_value_usd": 60000,
+                                    
+      "liability_cap_months": 12,
+                                        "complexity_tier": "standard"
+    }
+  }
+]

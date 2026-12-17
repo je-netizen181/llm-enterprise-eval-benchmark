@@ -1,0 +1,50 @@
+[
+  {
+    "model": "openai/gpt-4o",
+    "schema_pass": 0.67,
+    "field_acc": 0.667,
+    "critical_acc": 0.667,
+    "avg_latency_ms": 702.7,
+    "cost_10000_usd": 11.33
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "schema_pass": 0.67,
+    "field_acc": 0.6,
+    "critical_acc": 0.5,
+    "avg_latency_ms": 351.3,
+    "cost_10000_usd": 0.68
+  },
+  {
+    "model": "anthropic/claude-3-7-sonnet-latest",
+    "schema_pass": 0.67,
+    "field_acc": 0.667,
+    "critical_acc": 0.667,
+    "avg_latency_ms": 764.7,
+    "cost_10000_usd": 15.55
+  },
+  {
+    "model": "anthropic/claude-3-5-haiku-latest",
+    "schema_pass": 0.67,
+    "field_acc": 0.6,
+    "critical_acc": 0.5,
+    "avg_latency_ms": 403.0,
+    "cost_10000_usd": 4.15
+  },
+  {
+    "model": "mistral/mistral-large-latest",
+    "schema_pass": 0.67,
+    "field_acc": 0.667,
+    "critical_acc": 0.667,
+    "avg_latency_ms": 609.7,
+    "cost_10000_usd": 7.77
+  },
+  {
+    "model": "mistral/mistral-small-latest",
+    "schema_pass": 0.67,
+    "field_acc": 0.6,
+    "critical_acc": 0.5,
+    "avg_latency_ms": 320.3,
+    "cost_10000_usd": 0.78
+  }
+]
